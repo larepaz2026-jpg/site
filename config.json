@@ -1,0 +1,22 @@
+{
+  "dominio": "",
+  "ga4_id": "",
+  "whatsapp": "5516992206798",
+  "whatsapp_exibicao": "(16) 99220-6798",
+  "preco": "R$ 1.999",
+  "preco_numero": "1999.00",
+  "vagas": 9,
+  "datas": "",
+  "data_entrada": "",
+  "data_saida": "",
+
+  "empresa": { "nome": "", "razao_social": "", "cnpj": "", "cadastur": "", "email": "", "endereco_rua": "", "cidade": "", "uf": "", "cep": "" },
+
+  "hotel": { "nome": "", "endereco": "", "quarto": "", "check_in": "", "check_out": "" },
+
+  "condicoes": { "pagamento": "", "cancelamento": "", "criancas": "" },
+
+  "avaliacoes": [],
+  "casos": [],
+  "equipe": []
+}
